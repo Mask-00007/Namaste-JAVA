@@ -1,0 +1,18 @@
+package Ant_on_the_Boundary;
+
+class Solution {
+    public int returnToBoundaryCount(int[] nums) {
+        int count = 0;
+        long sum = 0;
+
+        for (int num : nums) {
+            sum += num;
+
+            if (sum == 0) {
+                count++;
+            }
+        }
+
+        return count;
+    }
+}
